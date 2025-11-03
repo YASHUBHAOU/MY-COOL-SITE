@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Mera Pehla Web Page</title>
+</head>
+<body>
+    <h1>Yeh mera heading hai!</h1>
+    <p>Yeh mera pehla paragraph hai. Main HTML seekh raha hoon.</p>
+
+    <h1>नमस्ते, मैं [YASHU BHAOU HU] हूँ!</h1>
+    <p>मैं HTML सीख रहा हूँ और ये बहुत आसान है!</p>
+
+    <img src="yashu.jpeg.jpeg" alt="यशु भाऊ" width="300">
+</body>
+</html>
+<h2 style="color: blue;">यह एक सब-हेडिंग है</h2>
+<p style="font-size: 18px; color: green;">यह पैराग्राफ है, फॉन्ट बड़ा और रंग हरा है।</p>
+<button style="padding: 10px 20px; font-size: 16px; background-color: #4CAF50; color: white; border: none; border-radius: 5px; cursor: pointer;">
+    क्लिक करें
+</button>
+<a href="https://google.com" target="_blank" style="color: red; text-decoration: none;">
+    गूगल पर जाएँ
+</a>
+<h3>मेरी पसंदीदा चीजें:</h3>
+<ul style="list-style-type: square; text-align: left; display: inline-block;">
+    <li>COFFEE</li>
+    <li>INSTAGRAM</li>
+    <li>AI</li>
+</ul>
+<!-- index.html में </body> से ठीक पहले पेस्ट करो -->
+<style>
+  body { font-family: 'Google Sans', sans-serif; text-align: center; background: linear-gradient(#ff9a9e, #fad0c4); }
+  img { border-radius: 50%; width: 150px; border: 5px solid white; box-shadow: 0 10px 20px rgba(0,0,0,0.3); }
+  .btn { background: #25D366; color: white; padding: 15px 30px; font-size: 20px; border-radius: 50px; cursor: pointer; }
+  .btn:hover { background: #128C7E; }
+</style>
+
+<script>
+  document.querySelector('.btn').onclick = () => alert('अरे! तूने क्लिक कर दिया 😜 अब 1 लाख फॉलोअर आ गए!');
+</script>
+<script>
+  document.querySelector('.btn').onclick = () => {
+    navigator.share?.({
+      title: "मेरा कूल पोर्टफोलियो 😎",
+      text: "देखो मेरा नया वेबसाइट, 1 सेकंड में बना!",
+      url: window.location.href
+    }) || alert('तुरंत 10 दोस्तों को शेयर कर! 🚀');
+  };
+</script>
